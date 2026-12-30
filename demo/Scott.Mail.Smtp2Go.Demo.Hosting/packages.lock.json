@@ -268,7 +268,9 @@
       "scott.mail.smtp2go.dependencyinjection": {
         "type": "Project",
         "dependencies": {
+          "Microsoft.Extensions.DependencyInjection": "[11.0.1, )",
           "Microsoft.Extensions.Http.Resilience": "[11.0.1, )",
+          "Microsoft.Extensions.Logging": "[11.0.1, )",
           "Microsoft.Extensions.Options.ConfigurationExtensions": "[11.0.1, )",
           "Scott.Mail.Smtp2Go": "[1.6.1, )"
         }

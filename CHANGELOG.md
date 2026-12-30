@@ -6,6 +6,14 @@ Pull requests opened by the `spec-drift` workflow record what changed in the pub
 
 ## [Unreleased]
 
+### Security
+
+- `System.Text.Json` is raised to 10.0.16 (from 10.0.15) for the `netstandard2.0` and `net8.0` targets of the core package, for the .NET denial-of-service advisories [CVE-2026-128145](https://github.com/advisories/GHSA-jhxf-6qff-p2jg) and [CVE-2026-136570](https://github.com/advisories/GHSA-mr7c-36pq-2g89). `net10.0` and `net11.0` use the in-box version: update the .NET runtime to 10.0.16 or 11.0.1.
+
+### Changed
+
+- The other `System.*`, `Microsoft.Bcl.*` and `Microsoft.Extensions.*` dependencies move to the same patch level: 10.0.16 for `netstandard2.0`, `net8.0` and `net10.0`, 11.0.1 for `net11.0`. `Microsoft.Extensions.Http.Resilience` is unchanged.
+
 ## [1.6.0] - 2026-11-26
 
 ### Added

@@ -6,6 +6,8 @@ Pull requests opened by the `spec-drift` workflow record what changed in the pub
 
 ## [Unreleased]
 
+## [1.6.1] - 2026-12-30
+
 ### Security
 
 - `System.Text.Json` is raised to 10.0.16 (from 10.0.15) for the `netstandard2.0` and `net8.0` targets of the core package, for the .NET denial-of-service advisories [CVE-2026-128145](https://github.com/advisories/GHSA-jhxf-6qff-p2jg) and [CVE-2026-136570](https://github.com/advisories/GHSA-mr7c-36pq-2g89). `net10.0` and `net11.0` use the in-box version: update the .NET runtime to 10.0.16 or 11.0.1.
@@ -104,7 +106,8 @@ First release.
 
 - Public API tracked with `Microsoft.CodeAnalysis.PublicApiAnalyzers`; the shipped surface for this release is in each project's `PublicAPI.Shipped.txt`. Package validation runs across target frameworks on every pack; a baseline against 1.3.5 is enabled from the next release.
 
-[Unreleased]: https://github.com/Jogai/Mail.Smtp2Go/compare/v1.6.0...HEAD
+[Unreleased]: https://github.com/Jogai/Mail.Smtp2Go/compare/v1.6.1...HEAD
+[1.6.1]: https://github.com/Jogai/Mail.Smtp2Go/compare/v1.6.0...v1.6.1
 [1.6.0]: https://github.com/Jogai/Mail.Smtp2Go/compare/v1.5.0...v1.6.0
 [1.5.0]: https://github.com/Jogai/Mail.Smtp2Go/compare/v1.4.0...v1.5.0
 [1.4.0]: https://github.com/Jogai/Mail.Smtp2Go/compare/v1.3.6...v1.4.0
